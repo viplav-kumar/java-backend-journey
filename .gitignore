@@ -1,0 +1,13 @@
+# Eclipse workspace metadata
+.metadata/
+
+# Eclipse generated files
+bin/
+*.class
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
